@@ -1,3 +1,11 @@
+const socket = io();
+// Listen for room number from server
+socket.on('roomNumber', (roomId) => {
+    const roomDiv = document.getElementById('roomNumber');
+    if (roomDiv) {
+        roomDiv.innerText = `Room: ${roomId}`;
+    }
+});
 // Set player labels based on role
 function updatePlayerLabels() {
     const p1 = document.getElementById('player1Label');
@@ -14,7 +22,6 @@ function updatePlayerLabels() {
         p2.classList.remove('underline');
     }
 }
-const socket = io();
 const chess = new Chess();
 let gameOver = false;
 const boardElement = document.querySelector('.chessboard');

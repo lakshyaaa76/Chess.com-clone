@@ -64,9 +64,12 @@
 <body>
     <h1>Welcome to the Index Page</h1>
     <div class="w-full h-screen flex flex-col items-center justify-center bg-zinc-900">
-        <div class="flex justify-between w-96 mb-2">
-            <div id="player1Label" class="text-white font-bold">Player 1 (White)</div>
-            <div id="player2Label" class="text-white font-bold">Player 2 (Black)</div>
+        <div class="flex flex-col w-96 mb-2">
+            <div class="flex justify-between">
+                <div id="player1Label" class="text-white font-bold">Player 1 (White)</div>
+                <div id="player2Label" class="text-white font-bold">Player 2 (Black)</div>
+            </div>
+            <div id="roomNumber" class="text-center text-xs text-gray-300 mt-1"></div>
         </div>
         <div class="relative w-96 h-96 mb-8">
             <div class="chessboard w-96 h-96"></div>
